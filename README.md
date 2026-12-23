@@ -55,7 +55,7 @@ All dates in `demo.js` are counted from today, so the demo never looks old. For 
 
 Open [Claude Code](https://claude.com/claude-code) or another coding assistant and say what you want in plain words. A prompt to start with:
 
-- "Make me my own version of this life dashboard, filled with my life instead of the demo data.
+"Make me my own version of this life dashboard, filled with my life instead of the demo data.
 
 Demo: https://aibyhana.github.io/vibe-coded-life-dashboard/
 Code: https://github.com/aibyhana/vibe-coded-life-dashboard
