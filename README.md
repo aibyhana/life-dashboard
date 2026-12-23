@@ -92,6 +92,12 @@ To show it inside another page:
 - The pictures and clothes were drawn in code for this demo, and the three songs were made for the app.
 - The fonts are Fraunces and Figtree. Their licences are in `licences/`.
 
+## Licence: not for commercial use
+
+You may look at this, copy it, change it and share it for anything that is **not commercial**, such as learning, hobby projects or your own dashboard. Pass on the licence and the copyright line with it. Selling it or using it for a business is not allowed.
+
+The full terms are in [LICENSE.md](LICENSE.md) (PolyForm Noncommercial 1.0.0). The fonts keep their own open licences, which are in `licences/`.
+
 ---
 
 *Vibe coded with [Claude](https://claude.ai).*
