@@ -55,7 +55,8 @@ All dates in `demo.js` are counted from today, so the demo never looks old. For 
 
 Open [Claude Code](https://claude.com/claude-code) or another coding assistant and say what you want in plain words. A prompt to start with:
 
-"Make me my own version of this life dashboard, filled with my life instead of the demo data.
+```bash
+Make me my own version of this life dashboard, filled with my life instead of the demo data.
 
 Demo: https://aibyhana.github.io/vibe-coded-life-dashboard/
 Code: https://github.com/aibyhana/vibe-coded-life-dashboard
@@ -68,6 +69,7 @@ Code: https://github.com/aibyhana/vibe-coded-life-dashboard
 6. The demo forgets changes when it reloads. Make mine save them. The coach, calendar and email are only samples, so tell me my options for making them real before you build that.
 7. Keep it private. Don't put my data in a public repo or on a public website.
 8. Check every tab on phone and computer size, then tell me how to open it."
+```
 
 ### Make it real
 
