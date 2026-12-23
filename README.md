@@ -4,6 +4,8 @@
 
 **This whole app is vibe coded.** I described what I wanted in plain words, Claude wrote every line, and I kept giving feedback until it felt right. No hand-written code.
 
+**[Try the live demo](https://aibyhana.github.io/vibe-coded-life-dashboard/)**
+
 It is one page for the whole day: what to work on, what to wear, what is left to spend, and an honest coach.
 
 **This is a demo.** Every name, plan, message and number in it is made up. My real dashboard and my data are not in this repo.
