@@ -53,13 +53,21 @@ All dates in `demo.js` are counted from today, so the demo never looks old. For 
 
 ### Keep vibe coding it
 
-Open the folder in [Claude Code](https://claude.com/claude-code) or another coding assistant and say what you want in plain words. Some prompts to start with:
+Open [Claude Code](https://claude.com/claude-code) or another coding assistant and say what you want in plain words. A prompt to start with:
 
-- "Read the README, then change the demo data to a student who is learning to cook."
-- "Change the Spanish page to French. Keep everything else."
-- "Make the Money tab use pounds."
+- "Make me my own version of this life dashboard, filled with my life instead of the demo data.
 
-Change one thing at a time, look at the page on a phone and on a computer, then commit. `index.html` is large, so ask for small edits and not for a rewrite.
+Demo: https://aibyhana.github.io/vibe-coded-life-dashboard/
+Code: https://github.com/aibyhana/vibe-coded-life-dashboard
+
+1. Get the code and read the README first. Work on a private copy.
+2. Start with what you already know about me. Show me a short list of what you'd use, and let me correct it.
+3. Ask me about anything missing, a few questions at a time: my goals, work or studies, weekly routine, deadlines, training, clothes, budget, and what I want the coach to help with. Never guess facts about me. If I skip something, leave it empty.
+4. Replace all the demo data with mine, and remove the demo bar. Change the Spanish page to something I want to learn, and hide tabs I don't need.
+5. Keep the design and layout. Make small edits, don't rewrite the page.
+6. The demo forgets changes when it reloads. Make mine save them. The coach, calendar and email are only samples, so tell me my options for making them real before you build that.
+7. Keep it private. Don't put my data in a public repo or on a public website.
+8. Check every tab on phone and computer size, then tell me how to open it."
 
 ### Make it real
 
