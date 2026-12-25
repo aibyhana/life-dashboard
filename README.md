@@ -4,7 +4,7 @@
 
 **This whole app is vibe coded.** I described what I wanted in plain words, Claude wrote every line, and I kept giving feedback until it felt right. No hand-written code.
 
-**[Try the live demo](https://aibyhana.github.io/vibe-coded-life-dashboard/)**
+**[Try the live demo](https://aibyhana.github.io/life-dashboard/)**
 
 It is one calm page for the whole day: what to work on, what to wear, what is left to spend, and an honest coach. Each screen shows one main thing, and the rest stays folded until you want it.
 
@@ -42,8 +42,8 @@ The dark evening look is the default. "Bring back the bold colours", at the end 
 There is nothing to install and nothing to build. The page needs a web address, so start a small local server:
 
 ```bash
-git clone https://github.com/aibyhana/vibe-coded-life-dashboard.git
-cd vibe-coded-life-dashboard
+git clone https://github.com/aibyhana/life-dashboard.git
+cd life-dashboard
 python3 -m http.server 8000
 ```
 
@@ -71,8 +71,8 @@ Open [Claude Code](https://claude.com/claude-code) or another coding assistant a
 ```bash
 Make me my own version of this life dashboard, filled with my life instead of the demo data.
 
-Demo: https://aibyhana.github.io/vibe-coded-life-dashboard/
-Code: https://github.com/aibyhana/vibe-coded-life-dashboard
+Demo: https://aibyhana.github.io/life-dashboard/
+Code: https://github.com/aibyhana/life-dashboard
 
 1. Get the code and read the README first. Work on a private copy.
 2. Start with what you already know about me. Show me a short list of what you'd use, and let me correct it.

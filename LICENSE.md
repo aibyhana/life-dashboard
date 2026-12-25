@@ -1,4 +1,4 @@
-Required Notice: Copyright 2026 aibyhana (https://github.com/aibyhana/vibe-coded-life-dashboard)
+Required Notice: Copyright 2026 aibyhana (https://github.com/aibyhana/life-dashboard)
 
 # PolyForm Noncommercial License 1.0.0
 
