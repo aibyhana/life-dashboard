@@ -101,6 +101,17 @@ fill('asks', {
   a4: { t: 'That the presentation goes well', at: stamp(-24), done: day(-10) }
 });
 
+/* happy thoughts. The groups are: now, day, hobby, soft (bittersweet) and later (someday) */
+const HAPPY = {
+  now: ['Fresh sheets', 'The first coffee, before anyone writes to me', 'A long shower with music', 'Sun on the kitchen floor', 'Texting a friend a silly photo', 'Soup on a rainy day'],
+  day: ['Waking up by the sea', 'A dinner table with room for ten', 'Showing my family a city I love', 'A garden with tomatoes'],
+  hobby: ['Reading a whole book in a weekend', 'Painting small postcards', 'A puzzle with too many pieces', 'Baking bread'],
+  soft: ['Old photos from school'],
+  later: ['Moving to a new city']
+};
+let hn = 0;
+for (const [g, L] of Object.entries(HAPPY)) L.forEach(t => { hn++; fill('happy', { ['h' + hn]: { g, o: hn, t, at: stamp(-30) + hn } }); });
+
 /* dreams, questions and the picture board */
 fill('life', {
   l1: { t: 'A job that feels like mine', h: 'year', at: stamp(-60), pin: 'waves' },

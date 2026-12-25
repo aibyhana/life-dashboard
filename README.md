@@ -1,4 +1,4 @@
-# Life dashboard ✨ a vibe coded life app
+# Life dashboard ✨ a vibe coded template
 
 ![vibe coded](https://img.shields.io/badge/100%25-vibe%20coded-d81e5b) ![built with Claude](https://img.shields.io/badge/built%20with-Claude-fde8ef) ![data](https://img.shields.io/badge/data-all%20made%20up-ffd84d)
 
@@ -6,25 +6,36 @@
 
 **[Try the live demo](https://aibyhana.github.io/vibe-coded-life-dashboard/)**
 
-It is one page for the whole day: what to work on, what to wear, what is left to spend, and an honest coach.
+It is one calm page for the whole day: what to work on, what to wear, what is left to spend, and an honest coach. Each screen shows one main thing, and the rest stays folded until you want it.
 
-**This is a demo.** Every name, plan, message and number in it is made up. My real dashboard and my data are not in this repo.
+**This is a template.** Every name, plan, message and number in it is made up, so you can swap in your own. My real dashboard and my data are not in this repo.
 
 ![The Today page](screenshots/today.webp)
 
 ## What is inside
 
-- **Today:** a wall of tiles with the next task, the day as a short list, mood, money left, training, outfit, email and news. "Start my day" and "Close my day" take a minute each.
-- **Plan:** the week in 90-minute sessions, deadlines, a focus timer and background sounds.
+- **Today:** the next task and at most three other things. Mood, money left, training, outfit, email and news wait under "Everything else". "Start my day" and "Close my day" take a minute each, and after midnight the page only says that everything can wait.
+- **Plan:** the next three days or the whole week in 90-minute sessions, deadlines, a focus timer and background sounds.
 - **Looks:** training with a weekly score, and a wardrobe that lays out an outfit for the weather.
 - **Growth:** opportunities with their deadlines, an analysis of what job ads ask for, and a daily Spanish phrase with a tutor.
 - **Money:** what is left to spend, accounts, a monthly budget, and a house that fills up brick by brick as you save.
-- **Goals:** dreams on a picture board, linked to the work that moves them, and a page for reflection.
+- **Goals:** dreams on a picture board, linked to the work that moves them, a page for reflection, and happy thoughts, one at a time.
 - **Coach:** a chat that looks at the plan and answers honestly.
 
-| Outfits | Money | Plan |
-| --- | --- | --- |
-| ![Outfits](screenshots/outfits.webp) | ![Money](screenshots/money.webp) | ![Plan](screenshots/plan.webp) |
+The dark evening look is the default. "Bring back the bold colours", at the end of "Everything else" on Today, switches to a bright one.
+
+| Outfits | Money |
+| --- | --- |
+| ![Outfits](screenshots/outfits.webp) | ![Money](screenshots/money.webp) |
+| **Plan** | **Happy thoughts** |
+| ![Plan](screenshots/plan.webp) | ![Happy thoughts](screenshots/happy.webp) |
+
+## Use it as a template
+
+1. Get your own private copy. Download the ZIP under "Code", or clone it as shown below. A fork of a public repo is always public, so don't put your real data in one.
+2. Fill it with your life. The prompt under [Keep vibe coding it](#keep-vibe-coding-it) does this with you, or edit `demo.js` yourself.
+3. Remove the demo bar, and hide the tabs you don't need.
+4. Make it save. The template forgets changes after a reload, see [Make it real](#make-it-real).
 
 ## Run it on your computer
 
@@ -43,10 +54,12 @@ Then open <http://localhost:8000>. What you change is gone after a reload.
 | I want to change | Look here |
 | --- | --- |
 | Names, goals, plans, emails, money, clothes | `demo.js`, sorted under headings such as `money` and `wardrobe` |
+| Happy thoughts | `demo.js`, search for `HAPPY` |
 | The sample answers of the coach, tutor and stylist | `demo.js`, under "sample answers" |
-| Layout, colours and behaviour | `index.html` (HTML, CSS and JavaScript in one file) |
-| The name at the top left | `index.html`, search for `my life` |
-| The black demo bar | `index.html`, search for `demoBar` |
+| Layout and behaviour | `index.html` (HTML, CSS and JavaScript in one file) |
+| Colours of the evening look | `index.html`, search for `--glow` |
+| The name at the top left (bright look) | `index.html`, search for `my life` |
+| The demo bar | `index.html`, search for `demoBar` |
 | Pictures and clothes | `pics/` and `cut/`. Replace a file and keep its name |
 
 All dates in `demo.js` are counted from today, so the demo never looks old. For example, `day(6)` means six days from now. Money is in cents, so `45000` is $450.
@@ -100,7 +113,7 @@ To show it inside another page:
 - Vibe coded means just that. It was tested by clicking through it, and there are no automated tests in this repo.
 - The coach is a demo and not a substitute for professional help.
 - The pictures and clothes were drawn in code for this demo, and the three songs were made for the app.
-- The fonts are Fraunces and Figtree. Their licences are in `licences/`.
+- The fonts are Instrument Sans, Fraunces and Figtree. Their licences are in `licences/`.
 
 ## Licence: not for commercial use
 
